@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "tokenmap": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/tokenmap-mcp/dist/cli.js",
+        "serve",
+        "--root",
+        "/absolute/path/to/your/repository"
+      ]
+    }
+  }
+}

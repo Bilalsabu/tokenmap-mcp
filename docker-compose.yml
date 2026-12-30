@@ -1,0 +1,11 @@
+services:
+  tokenmap:
+    build: .
+    stdin_open: true
+    volumes:
+      - .:/workspace:ro
+      - tokenmap-data:/data
+    command: ["serve", "--root", "/workspace", "--db", "/data/index.sqlite"]
+
+volumes:
+  tokenmap-data:
