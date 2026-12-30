@@ -9,7 +9,7 @@ function runGit(rootDir: string, args: string[]): string | null {
       stdio: ["ignore", "pipe", "ignore"],
       windowsHide: true,
       timeout: 5000,
-    }).trim();
+    }).trimEnd(); // Leading spaces are significant in porcelain status.
   } catch {
     return null;
   }
